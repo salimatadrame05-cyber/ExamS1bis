@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Formulaire d'inscription</h1>
+        
+        <p class="form-description">Veuillez remplir tous les champs ci-dessous pour créer votre compte</p>
+        
+        <form action="#" method="post">
+            <div class="form-row">
+                <label for="id-type">
+                    Type d'identifiant
+                    <span class="label-hint">Sélectionnez le type d'identifiant</span>
+                </label>
+                <div class="input-container">
+                    <select id="id-type" name="id-type" required>
+                        <option value="" disabled selected>Sélectionnez une option</option>
+                        <option value="email">Adresse e-mail</option>
+                        <option value="phone">Numéro de téléphone</option>
+                        <option value="username">Nom d'utilisateur</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="user-id">
+                    Votre Identifiant
+                    <span class="label-hint">Votre Identifiant</span>
+                </label>
+                <div class="input-container">
+                    <input type="text" id="user-id" name="user-id" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="last-name">
+                    Nom
+                    <span class="label-hint">Nom de famille</span>
+                </label>
+                <div class="input-container">
+                    <input type="text" id="last-name" name="last-name" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="first-name">
+                    Prénoms
+                    <span class="label-hint">Prénoms</span>
+                </label>
+                <div class="input-container">
+                    <input type="text" id="first-name" name="first-name" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="password">
+                    Mot de passe
+                    <span class="label-hint">Créez un mot de passe pour la connexion</span>
+                </label>
+                <div class="input-container">
+                    <input type="password" id="password" name="password" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="confirm-password">
+                    Confirmation du mot de passe
+                    <span class="label-hint">Confirmez votre mot de passe</span>
+                </label>
+                <div class="input-container">
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                </div>
+            </div>
+            
+            <div class="form-row">
+                <label for="email">
+                    E-mail Personnel
+                    <span class="label-hint">E-mail personnel</span>
+                </label>
+                <div class="input-container">
+                    <input type="email" id="email" name="email" required>
+                </div>
+            </div>
+            
+            <div class="form-row captcha-row">
+                <label for="captcha">
+                    Captcha
+                    <span class="label-hint">Saisissez les caractères ci-dessous</span>
+                </label>
+                <div class="input-container">
+                    <div class="captcha-container">
+                        <div class="captcha-code">A3B7C9</div>
+                        <input type="text" id="captcha" name="captcha" class="captcha-input" required maxlength="6" placeholder="Entrez le code">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="button-container">
+                <button type="submit" class="submit-btn">S'inscrire</button>
+            </div>
+        </form>
+        
+        <div class="form-footer">
+            <p>En vous inscrivant, vous acceptez nos conditions d'utilisation et notre politique de confidentialité.</p>
+        </div>
+    </div>
+</body>
+</html>
